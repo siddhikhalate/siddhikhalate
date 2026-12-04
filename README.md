@@ -12,6 +12,8 @@ Frontend: React, TypeScript, Tailwind CSS, Angular (training project)
 Databases: MySQL, PostgreSQL
 Testing: JUnit 5, Mockito, MockMvc, Vitest, React Testing Library
 Tools: Git, Maven, Docker, GitHub Actions, Swagger/OpenAPI, Postman
+
+
 Featured projects
 FinGuard AI: Transaction Monitoring Platform
 
