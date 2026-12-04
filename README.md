@@ -23,12 +23,12 @@ Event-driven fraud monitoring platform made of six Spring Boot microservices on 
 ### PulseChat: Real-Time Chat Application
 1-to-1 and group chat over STOMP WebSocket, with JWT security on REST and WebSocket frames, room-membership checks, paginated PostgreSQL history with duplicate-send protection, and Redis TTL presence. It has 12 backend tests and 4 frontend tests.
 **Stack:** Java 17, Spring Boot 3, Spring Security, WebSocket, Redis, PostgreSQL, React, TypeScript, Docker
-**Links:** [Code](https://github.com/siddhikhalate?tab=repositories) | [Swagger API docs](https://pulsechat-backend-jnvi.onrender.com/swagger-ui.html)
+**Links:** [Code](https://github.com/siddhikhalate/pulsechat-realtime-app) | [Swagger API docs](https://pulsechat-backend-jnvi.onrender.com/swagger-ui.html)
  
 ### Lakeside Hotel: Room Booking System
 Full stack booking application with a role-based, JWT-secured Spring Boot REST API and a React frontend. Rooms and bookings are modelled with JPA/Hibernate on MySQL.
 **Stack:** Java 17, Spring Boot 3, Spring Security 6, JPA, Hibernate, MySQL, React
-**Links:** [Code](https://github.com/siddhikhalate?tab=repositories)
+**Links:** [Code](https://github.com/siddhikhalate/Hotel-management))
  
 ## Certifications and practice
  
