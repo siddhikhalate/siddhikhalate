@@ -15,6 +15,7 @@ Tools: Git, Maven, Docker, GitHub Actions, Swagger/OpenAPI, Postman
 
 
 Featured projects
+
 FinGuard AI: Transaction Monitoring Platform
 
 Event-driven fraud monitoring platform made of six Spring Boot microservices on Kafka. It uses the Transactional Outbox pattern, idempotency keys, Redis sliding-window velocity tracking and rule-based fraud scoring, with JWT and role-based security at the gateway. Spring AI writes analyst explanations, with a deterministic fallback.
@@ -37,8 +38,11 @@ Certifications and practice
 HackerRank: Java (Basic), SQL (Basic), Java 5-star badge (profile)
 Azure Fundamentals (Infosys Springboard), Programming in Java (NPTEL)
 Get in touch
+
 Email: Siddh.khalate2000@gmail.com
+
 LinkedIn: siddhi-khalate
+
 Portfolio: portfolio-coral-one-77.vercel.app
 <!--
 **siddhikhalate/siddhikhalate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
